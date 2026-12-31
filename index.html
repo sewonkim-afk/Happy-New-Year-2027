@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year — Dr.Reju-All</title>
+<meta name="claude:search" content="An interactive New Year letter from Dr.Reju-All to its creators. Tap the night sea and the first sunrise of 2027 comes up, with the sun becoming the zero in 2027. A thank-you note follows below on the water. A holiday greeting card or e-card.">
+<meta name="description" content="A New Year thank-you letter from Dr.Reju-All to our creators.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Happy New Year from Dr.Reju-All">
+<meta property="og:description" content="The first sunrise of 2027 is waiting for you.">
+<meta name="theme-color" content="#0a1d3c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Figtree:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light;--night:#0a1d3c;--navy:#10284f;--brown:#533c32;--sea:#124c78;--sun:#ffd23f;--coral:#ff7a59;--peach:#ffc48f;--t:2.6s cubic-bezier(.3,.1,.2,1)}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  body{background:var(--night);color:#fff;font:500 19px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background var(--t)}
+  body.dawn{background:var(--sea)}
+  .disp{font-family:Unbounded,Figtree,system-ui,sans-serif;font-weight:600}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:4px;border-radius:6px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ===== First screen: night sea, then sunrise ===== -->
+<style>
+  .hero{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;--hz:70%}
+  .hero>*{position:absolute}
+  .sky{inset:0 0 calc(100% - var(--hz))}
+  .sky.n{background:linear-gradient(#071530,#0f2b57 70%,#1d4474)}
+  .sky.d{opacity:0;transition:opacity var(--t);background:linear-gradient(#ff7a59,#ff9e6e 45%,#ffc48f 80%,#ffe0a3)}
+  .dawn .sky.d{opacity:1}
+  .stars i{position:absolute;border-radius:50%;background:#fff;animation:tw 3.5s ease-in-out infinite alternate}
+  @keyframes tw{to{opacity:.15}}
+  .rays{left:var(--sx,40%);top:var(--sy,40%);width:300vmax;height:300vmax;margin:-150vmax 0 0 -150vmax;opacity:0;transition:opacity 1.6s ease 1.2s;
+    background:repeating-conic-gradient(rgba(255,240,190,.3) 0 7.5deg,transparent 7.5deg 15deg);
+    -webkit-mask:radial-gradient(#000 4%,transparent 34%);mask:radial-gradient(#000 4%,transparent 34%);animation:spin 240s linear infinite}
+  @keyframes spin{to{transform:rotate(1turn)}}
+  .dawn .rays{opacity:1}
+  .greet{left:0;right:0;top:13%;text-align:center;font-size:clamp(27px,7.4vw,52px);line-height:1.1;color:var(--brown);opacity:0;transform:translateY(14px);transition:opacity 1s ease 1.7s,transform 1s ease 1.7s}
+  .dawn .greet{opacity:1;transform:none}
+  .year{left:0;right:0;top:calc(var(--hz)*.62);transform:translateY(-50%);display:flex;justify-content:center;align-items:center;gap:.06em;
+    font-size:min(26vw,30vh,250px);line-height:1;color:#fff;transition:color var(--t)}
+  .dawn .year{color:var(--brown)}
+  .sun{flex:none;width:.86em;height:.86em;border-radius:50%;background:var(--sun);transform:translateY(var(--dy,1.2em));
+    box-shadow:0 0 .5em .1em rgba(255,210,63,.55);position:relative;z-index:-1}
+  .live .sun{transition:transform var(--t)}
+  .dawn .sun{transform:none}
+  .roll{display:block;height:1em;overflow:hidden}
+  .roll b{display:block;height:1em;font-weight:inherit;transition:transform 1s cubic-bezier(.6,0,.2,1) 1.2s}
+  .dawn .roll b{transform:translateY(-100%)}
+  .isle{left:0;right:0;bottom:calc(100% - var(--hz) - 1px);height:13%;width:100%;fill:#0b2344;transition:fill var(--t)}
+  .dawn .isle{fill:#d9583f}
+  .isle .b{fill:#081a35;transition:fill var(--t)}.dawn .isle .b{fill:#a63d3f}
+  .water{inset:var(--hz) 0 0;background:linear-gradient(#0f2f5a,var(--night))}
+  .water.d{opacity:0;transition:opacity var(--t);background:linear-gradient(#2f86a8,var(--sea))}
+  .dawn .water.d{opacity:1}
+  .glint{left:var(--sx,40%);top:var(--hz);bottom:0;width:0}
+  .glint i{position:absolute;height:5px;border-radius:3px;background:var(--sun);transform:translateX(-50%) scaleX(.45);opacity:.4;transition:transform var(--t),opacity var(--t)}
+  .dawn .glint i{transform:translateX(-50%);opacity:.95}
+  .boat{right:14%;top:calc(var(--hz) + 7%);width:clamp(74px,17vw,130px);animation:bob 4.5s ease-in-out infinite;transform-origin:50% 90%}
+  @keyframes bob{0%,100%{transform:rotate(-3deg)}50%{transform:translateY(5px) rotate(3deg)}}
+  .go{inset:0;width:100%;height:100%;border:0;background:none;color:#fff;cursor:pointer;font:600 18px/1.4 Figtree,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+  .go:focus-visible{outline-offset:-8px}
+  .go span{position:absolute;left:16px;right:16px;bottom:max(26px,5%);transition:opacity .4s}
+  .dawn .go{visibility:hidden}
+  .more{left:50%;bottom:max(14px,3%);transform:translateX(-50%);padding:10px 18px;min-height:44px;color:#fff;font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .8s ease 2.4s}
+  .more svg{display:block;width:16px;margin:4px auto 0;animation:dip 1.6s ease-in-out infinite}
+  @keyframes dip{50%{transform:translateY(5px)}}
+  .dawn .more{opacity:1;visibility:visible}
+</style>
+<header class="hero" id="hero">
+  <div class="sky n"></div>
+  <div class="stars" id="stars" style="inset:0 0 34%" aria-hidden="true"></div>
+  <div class="sky d"></div>
+  <div class="rays" aria-hidden="true"></div>
+  <p class="greet disp">Happy New Year</p>
+  <h1 class="year disp" id="year" aria-label="2027"><span>2</span><span class="sun" id="sun"></span><span>2</span><span class="roll"><b>6</b><b>7</b></span></h1>
+  <svg class="isle" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M620 100C700 84 735 34 800 30c50-3 70 28 110 26 40-2 60-22 90-24v68z"/><path class="b" d="M0 100V62c40-10 62 6 96 14 40 9 70 20 130 24zM820 100c50-6 90-34 130-34 20 0 35 6 50 10v24z"/></svg>
+  <div class="water"></div><div class="water d"></div>
+  <div class="glint" id="glint" aria-hidden="true"></div>
+  <svg class="boat" viewBox="0 0 120 84" aria-hidden="true"><path d="M60 6 88 50H32z" fill="#fff"/><path d="M60 6v44h28z" fill="#d5e3ee"/><path d="M4 40l28 10h56l28-10-22 36H26z" fill="#fff"/><path d="M60 50h28l28-10-22 36H60z" fill="#d5e3ee"/><path d="M10 78q12-5 25 0t25 0 25 0 25 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".6"/></svg>
+  <button class="go" id="go"><span>Tap to bring up the first sunrise of 2027</span></button>
+  <a class="more" id="more" href="#letter">Read our letter<svg viewBox="0 0 16 12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3l6 6 6-6"/></svg></a>
+</header>
+
+<!-- ===== The letter, on the water ===== -->
+<style>
+  .letter{max-width:640px;margin:0 auto;padding:72px 26px 88px}
+  .letter p{text-wrap:pretty}
+  .letter p+p{margin-top:22px}
+  .dear{font-size:clamp(25px,6vw,34px);line-height:1.2;margin-bottom:26px}
+  .hny{font-size:clamp(25px,6vw,34px);line-height:1.2;margin:48px 0 14px!important}
+  .sign img{display:block;width:190px;height:auto;margin-top:12px}
+</style>
+<main class="letter" id="letter">
+  <p class="dear disp">Dear Creators,</p>
+  <p>As 2026 comes to a close, we want to take a moment to express our heartfelt gratitude to each and every one of you.</p>
+  <p>One of the most meaningful parts of this year has been connecting with incredible creators like you, sharing our brand story, and getting to know the passionate and creative individuals behind the content.</p>
+  <p>We hope 2027 brings us even more opportunities to connect, create, and grow together.</p>
+  <p>As we welcome the new year, we wish you and your loved ones happiness, good health, endless inspiration, and many beautiful moments.</p>
+  <p>Thank you for being a part of our journey.</p>
+  <p class="hny disp">Happy New Year!</p>
+  <div class="sign"><p>With love and gratitude,</p><img src="data:image/png;base64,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" width="318" height="76" alt="Dr.Reju-All"></div>
+</main>
+
+<script>
+{
+  const $=i=>document.getElementById(i),hero=$('hero'),sun=$('sun'),year=$('year'),body=document.body;
+  const r=(a,b)=>a+Math.random()*(b-a);
+
+  $('stars').innerHTML=Array.from({length:70},()=>{const s=r(1.5,3.6).toFixed(1);
+    return `<i style="left:${r(0,100).toFixed(1)}%;top:${r(0,100).toFixed(1)}%;width:${s}px;height:${s}px;animation-delay:-${r(0,7).toFixed(1)}s"></i>`}).join('');
+  $('glint').innerHTML=[92,70,84,54,62].map((w,i)=>`<i style="width:${w*1.5}px;top:${5+i*12}%;left:${[0,14,-12,10,-8,12,-4,6][i]}px"></i>`).join('');
+
+  // the sun waits half under the horizon, then rises into the gap in 2_27
+  const place=()=>{
+    const H=hero.clientHeight,d=sun.offsetHeight,y=year.offsetTop-year.offsetHeight/2+sun.offsetTop+d/2;
+    hero.style.setProperty('--sx',sun.offsetLeft+d/2+'px');
+    hero.style.setProperty('--sy',y+'px');
+    hero.style.setProperty('--dy',H*.7-y+d*.12+'px');
+  };
+  const ro=new ResizeObserver(place);ro.observe(hero);ro.observe(year);
+  document.fonts?.ready.then(place);
+
+  $('go').addEventListener('click',()=>{body.classList.add('live','dawn');$('more').focus({preventScroll:true})});
+  $('more').addEventListener('click',e=>{e.preventDefault();$('letter').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+}
+</script>
+</body>
+</html>
